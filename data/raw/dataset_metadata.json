@@ -1,0 +1,10 @@
+{
+  "source": "NASA POWER API",
+  "location": "Ramanathapuram, Tamil Nadu (9.37N, 78.83E)",
+  "date_range": "2023-01-01 to 2025-01-31",
+  "total_rows": 18288,
+  "columns": 24,
+  "curtailment_rate": 3.3,
+  "deficit_rate": 0.4,
+  "generated_at": "2026-02-19 14:43:47"
+}

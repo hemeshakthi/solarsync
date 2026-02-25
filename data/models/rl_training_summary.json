@@ -1,0 +1,11 @@
+{
+  "baseline_curtailment": 16.88390050410272,
+  "mean_reward": 3012.0,
+  "std_reward": 23.528705871764387,
+  "mean_length": 24.0,
+  "mean_curtailment": 0.0,
+  "improvement_mw": 16.88390050410272,
+  "improvement_percent": 100.0,
+  "success": true,
+  "training_time_seconds": 266.6707124710083
+}
