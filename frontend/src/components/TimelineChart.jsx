@@ -63,7 +63,6 @@ export default function TimelineChart({ history = [] }) {
       {isEmpty ? (
         <div className="h-48 flex items-center justify-center text-gray-600 text-sm">
           <div className="text-center">
-            <div className="text-3xl mb-2">📈</div>
             <p>Start the simulation to see live chart data</p>
           </div>
         </div>

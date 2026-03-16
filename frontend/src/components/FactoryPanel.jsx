@@ -1,6 +1,5 @@
-import { Factory, Battery, IndianRupee, Zap } from 'lucide-react';
+import { Battery, IndianRupee, Zap } from 'lucide-react';
 
-const FACTORY_ICONS = ['🏭', '🥛', '❄️'];
 const FACTORY_COLORS = [
   { border: 'border-blue-700/40', bg: 'from-blue-900/40 to-blue-950/60', accent: 'text-blue-300', bar: 'bg-blue-400', tag: 'bg-blue-400/20 text-blue-300' },
   { border: 'border-cyan-700/40',  bg: 'from-cyan-900/40 to-cyan-950/60',  accent: 'text-cyan-300',  bar: 'bg-cyan-400',  tag: 'bg-cyan-400/20 text-cyan-300' },
@@ -16,7 +15,7 @@ function MiniBar({ value, max, color }) {
   );
 }
 
-function FlexLoad({ name, current_mw, target_mw, max_mw, barColor }) {
+function FlexLoad({ name, current_mw, max_mw, barColor }) {
   return (
     <div className="py-0.5">
       <div className="flex justify-between text-xs text-gray-400 mb-0.5">
@@ -32,7 +31,6 @@ export default function FactoryPanel({ factory, index }) {
   if (!factory) return null;
 
   const c = FACTORY_COLORS[index] ?? FACTORY_COLORS[0];
-  const icon = FACTORY_ICONS[index] ?? '🏭';
 
   const {
     name = 'Factory',
@@ -58,7 +56,6 @@ export default function FactoryPanel({ factory, index }) {
       {/* Header */}
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <span className="text-xl">{icon}</span>
           <div>
             <h3 className={`${c.accent} font-bold text-xs leading-tight`}>{name}</h3>
             <p className="text-gray-500 text-xs">{base_load_mw} MW base</p>
@@ -67,7 +64,7 @@ export default function FactoryPanel({ factory, index }) {
         <div className={`text-xs px-1.5 py-0.5 rounded-full font-medium ${
           isAbsorbing ? 'bg-green-400/20 text-green-300' : c.tag
         }`}>
-          {isAbsorbing ? '⚡ ABSORBING' : 'IDLE'}
+          {isAbsorbing ? 'ABSORBING' : 'IDLE'}
         </div>
       </div>
 
@@ -94,7 +91,6 @@ export default function FactoryPanel({ factory, index }) {
               key={loadName}
               name={loadName}
               current_mw={load.current_mw ?? 0}
-              target_mw={load.target_mw ?? 0}
               max_mw={load.max_mw ?? 1}
               barColor={c.bar}
             />
